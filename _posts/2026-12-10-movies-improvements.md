@@ -1,5 +1,5 @@
 ---
-title: Making movies 10x faster
+title: Making movies 11x faster
 date: 2026-12-10T10:00:00-05:00
 author: Daniel Garcia Briseno & Helioviewer Team
 layout: post
